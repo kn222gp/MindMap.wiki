@@ -1,3 +1,3 @@
-[Iteration 1, Vecka 14](https://github.com/kn222gp/MindMap/wiki/Iteration1)
-Iteration 2, Vecka 15
-Iteration 3, Vecka 16
+[Iteration 1, Vecka 14](https://github.com/kn222gp/MindMap/wiki/Iteration1)  
+Iteration 2, Vecka 15  
+Iteration 3, Vecka 16  
