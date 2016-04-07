@@ -4,4 +4,6 @@ Men innan jag drar igång med detta måste jag först formatera min laptop då d
 * Formatera datorn - 3h  
 * Installera Android Studio och göra en första setup efter hur jag vill ha det - 2h  
 * Göra olika tutorials - 6h  
-* Dokumentation - 2h
+* Dokumentation - 2h  
+
+Räknad tid - 13h
