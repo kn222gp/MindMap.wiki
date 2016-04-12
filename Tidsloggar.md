@@ -15,3 +15,10 @@
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
 |Tisdag|2016-04-12|3h|Lekt runt med kod från förra iteration och testat runt lite i den. Fortsatt ett par steg i tutorialen. (https://www.raywenderlich.com/78574/android-tutorial-for-beginners-part-2) |  
+
+
+---  
+
+###Total tid från alla iterationer
+
+9h 25min
