@@ -6,7 +6,7 @@
 |Onsdag|2016-04-06|2h|Fått android studio att fungera på datorn efter många uppdateringar|
 |Torsdag|2016-04-07|2h 45min|Gjort tutorials för android studio. (https://www.raywenderlich.com/78574/android-tutorial-for-beginners-part-1)|
 |---|---|---|---|
-|Total tid|---|---|6h 25min|
+|Total tid|---|6h 25min|
 
 ---  
 
