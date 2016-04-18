@@ -15,10 +15,13 @@
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
 |Tisdag|2016-04-12|3h|Lekt runt med kod från förra iteration och testat runt lite i den. Fortsatt ett par steg i tutorialen. (https://www.raywenderlich.com/78574/android-tutorial-for-beginners-part-2) |  
-
+|Torsdag|2016-04-14|2h|Tittat vidare på tutorials|
+|Torsdag|2016-04-14|2h|Fixat upp ett nytt projekt kallat "MindMap" i Android Studio.|
+|||||
+|Total tid|---|7h |
 
 ---  
 
 ###Total tid från alla iterationer
 
-9h 25min
+13h 25min
