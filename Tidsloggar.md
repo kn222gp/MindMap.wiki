@@ -22,6 +22,13 @@
 
 ---  
 
+###Tidslogg iteration 3, vecka 16.  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Tisdag|2016-04-19|4h 30min|Jobbat på projektet. Lagt till ett text fält och en add knapp. Användaren kan nu lägga till simpel text med bakgrundsfärg på den tomma ytan. Också lagt till lite felhantering gällande textfältet. |  
+|||||
+|Total tid|---|4h 30min|
 ###Total tid från alla iterationer
 
-13h 25min
+17h 55min
