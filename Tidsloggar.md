@@ -27,8 +27,14 @@
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
 |Tisdag|2016-04-19|4h 30min|Jobbat på projektet. Lagt till ett text fält och en add knapp. Användaren kan nu lägga till simpel text med bakgrundsfärg på den tomma ytan. Också lagt till lite felhantering gällande textfältet. |  
+|Onsdag|2016-04-20|5h|Försökt få något att hända när jag håller fingret på en "TextView" som printats ut av "Add-knappen".
+Funkar inte alls just nu. |  
 |||||
-|Total tid|---|4h 30min|
+|Total tid|---|9h 30min|
+
+---  
+
+
 ###Total tid från alla iterationer
 
-17h 55min
+22h 55min
