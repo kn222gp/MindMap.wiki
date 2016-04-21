@@ -28,12 +28,13 @@
 |---|---|---|---|
 |Tisdag|2016-04-19|4h 30min|Jobbat på projektet. Lagt till ett text fält och en add knapp. Användaren kan nu lägga till simpel text med bakgrundsfärg på den tomma ytan. Också lagt till lite felhantering gällande textfältet. |  
 |Onsdag|2016-04-20|5h|Försökt få något att hända när jag håller fingret på en "TextView" som printats ut av "Add-knappen". Funkar inte alls just nu. |  
+|Torsdag|2016-04-21|5h 30min|"Textviews" som läggs till med "Add-knappen" hamnar nu en en oval form med orange bakgrund. Texten läggs centrerad i denna form och det går att flytta dessa former genom att hålla fingret på dom och dra.| 
 |||||
-|Total tid|---|9h 30min|
+|Total tid|---|15h|
 
 ---  
 
 
 ###Total tid från alla iterationer
 
-22h 55min
+28h 25min
