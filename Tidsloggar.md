@@ -34,7 +34,14 @@
 
 ---  
 
+###Tidslogg iteration 6, vecka 19.  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Måndag|2016-05-09|5h 30min|Ändrat "Touch" koden. Kan nu flytta runt på den stora ytan genom att dra fingret över den. Detta fick dock min ursprungliga touch funktionalitet att förstöras. Kan inte längre flytta enskilda "TextViews". |  
+|||||
+|Total tid|---|5h 30min|
 
 ###Total tid från alla iterationer
 
-28h 25min
+33h 55min
