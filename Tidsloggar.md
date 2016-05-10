@@ -39,9 +39,11 @@
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
 |Måndag|2016-05-09|5h 30min|Ändrat "Touch" koden. Kan nu flytta runt på den stora ytan genom att dra fingret över den. Detta fick dock min ursprungliga touch funktionalitet att förstöras. Kan inte längre flytta enskilda "TextViews". |  
+|Tisdag|2016-05-10|6h 40min|Försökt lösa buggen från igår utan lyckat resultat. Försökt med bland annat refaktorera så att jag får en annan klass som både skapar "TextViews" och sköter deras ontouch skript. Får försöka komma på annan lösning... |  
+
 |||||
-|Total tid|---|5h 30min|
+|Total tid|---|12h 10min|
 
 ###Total tid från alla iterationer
 
-33h 55min
+40h 35min
