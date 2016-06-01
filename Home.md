@@ -36,7 +36,7 @@ Man ska kunna dela sin mindmap så att flera personer kan vara inne på samma mi
 Synkning mot google för att kunna fortsätta där man slutade fast på en annan enhet.
 
 ####Teknik
-Miljö: Android Studio/NetBeans eller IntelliJ IDEA
+Miljö: Android Studio/NetBeans eller IntelliJ IDEA  
 Språk: Java
 
 ####Utvecklingsprocess och dokumentation
