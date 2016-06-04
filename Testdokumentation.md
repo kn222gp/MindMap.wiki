@@ -31,18 +31,18 @@ Pass = ✓ Fail = ✗
 |-------|-------|--------|----------------|---------|-------|  
 |T1 |BK1 |Manuellt |Inputfält finns och tangentbord kommer fram när användare trycker på detta fält |Tangentbord kommer fram när användare trycker på inputfältet |✓ |  
 |T2 |BK2 |Manuellt |Text läggs till i layouten när "add"-knappen trycks |Textvy läggs till utan detaljer på layout|✓ |   
-|T3 |BK3 |Manuellt |Hålls finger på en textvy och drar ska textvy flyttas med fingret position |Appen krashar när finger hålls nere på tillagd textvy |✗ |
+|T3 |BK3 |Manuellt |Hålls finger på en textvy och drar ska textvy flyttas med fingret position |Textvyen flyttas med fingret |✓ |
 |T4 |BK4 |Manuellt |Dras fingret över layouten panoreras allt tillsammans. |Inget händer |✗ |  
-|T5 |BK5 |Manuellt |Dras fingrar till varandra zoomas layouten ut. Dras fingrar från varandra zoomas layouten ut |Inget händer |✗ |  
+|T5 |BK5 |Manuellt |Dras fingrar till varandra zoomas layouten ut. Dras fingrar från varandra zoomas layouten ut |Appen krashar |✗ |  
 
 #####09-05-2016  
 |TestID |KravID |Testtyp |Förväntat utfall|Resultat |Status | 
 |-------|-------|--------|----------------|---------|-------|  
 |T1 |BK1 |Manuellt |Inputfält finns och tangentbord kommer fram när användare trycker på detta fält |Tangentbord kommer fram när användare trycker på inputfältet |✓ |  
 |T2 |BK2 |Manuellt |Text läggs till i layouten när "add"-knappen trycks |Textvy läggs till utan detaljer på layout|✓ |   
-|T3 |BK3 |Manuellt |Hålls finger på en textvy och drar ska textvy flyttas med fingret position |Appen krashar när finger hålls nere på tillagd textvy |✗ |
-|T4 |BK4 |Manuellt |Dras fingret över layouten panoreras allt tillsammans. |Inget händer |✓ |  
-|T5 |BK5 |Manuellt |Dras fingrar till varandra zoomas layouten ut. Dras fingrar från varandra zoomas layouten ut |Inget ✓ |
+|T3 |BK3 |Manuellt |Hålls finger på en textvy och drar ska textvy flyttas med fingret position |Buggar då det blir kollision med den andra touchfunktionen |✗ |
+|T4 |BK4 |Manuellt |Dras fingret över layouten panoreras allt tillsammans. |Panoreringen funkar som den ska. |✓ |  
+|T5 |BK5 |Manuellt |Dras fingrar till varandra zoomas layouten ut. Dras fingrar från varandra zoomas layouten ut |Zoomen funkar som den ska.| ✓ |
 ---  
 
 #Krav
