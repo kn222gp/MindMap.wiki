@@ -15,7 +15,7 @@ Pass = ✓ Fail = ✗
 |T2 |BK2 |Manuellt |Text läggs till i layouten när "add"-knappen trycks |Textvy läggs till utan detaljer på layout|✓ |19-04-2016|  
 |T3 |BK3 |Manuellt |Hålls finger på en textvy och drar ska textvy flyttas med fingret position |Appen krashar när finger hålls nere på tillagd textvy |✗ |20-04-2016|  
 |T4 |BK4 |Manuellt |Dras fingret över layouten panoreras allt tillsammans. |Inget händer |✗ |29-04-2016 |  
-|T5 |BK5 |Manuellt |Dras fingrar till varandra zoomas layouten ut. Dras fingrar från varandra zoomas layouten ut |Inget händer |✗ |29-04-2016 |
+|T5 |BK5 |Manuellt |Dras fingrar till varandra zoomas layouten ut. Dras fingrar från varandra zoomas layouten ut |Inget händer |✗ |29-04-2016 |  
 ---  
 
 #Krav
