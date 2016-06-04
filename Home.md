@@ -1,5 +1,4 @@
-[Vision](https://github.com/kn222gp/MindMap/wiki/Vision)  
-[Iterationsplaner](https://github.com/kn222gp/MindMap/wiki/Iterationsplaner)  
+[Vision](https://github.com/kn222gp/MindMap/wiki/Vision)   
 [Tidslogg](https://github.com/kn222gp/MindMap/wiki/Tidsloggar)  
 [Testdokumentation](https://github.com/kn222gp/MindMap/wiki/Testdokumentation)  
 [Krav](https://github.com/kn222gp/MindMap/wiki/Krav)  
