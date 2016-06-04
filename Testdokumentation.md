@@ -10,3 +10,15 @@
 ###Extra krav
 * EK1 - Man ska kunna dela sin mindmap så att flera personer kan vara inne på samma mindmap och ändra i den tillsammans, tänk google docs.  
 * EK2 - Synkning mot google för att kunna fortsätta där man slutade fast på en annan enhet.
+
+--- 
+
+#Test
+---  
+###Testspecifikation  
+
+|TestID |KravID |Testtyp |Förväntat utfall|Resultat |Status |Kommentar |
+|-------|-------|--------|----------------|---------|-------|----------|
+|T1 |BK1 |Manuellt |Textvy läggs till utan detaljer på layout |Textvy läggs till utan detaljer på layout|Klar|...|
+
+
