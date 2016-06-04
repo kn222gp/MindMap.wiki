@@ -34,6 +34,28 @@
 
 ---  
 
+###Tidslogg iteration 4, vecka 17. 
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|||||  
+|||||
+|||||
+|||||
+|Total tid|---||
+
+---  
+
+###Tidslogg iteration 5, vecka 18. 
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|||||  
+|||||
+|||||
+|||||
+|Total tid|---||
+
+---  
+
 ###Tidslogg iteration 6, vecka 19.  
 
 |Dag|Datum|Tid|Jobbat med...|  
@@ -43,6 +65,44 @@
 |Tisdag|2016-05-10|40min|Löst mitt problem med "TextViews" någorlunda. En buggig version, men det går i alla fall att flytta varje seperat nu samt flytta alla samtidigt (pan/zoom).|  
 |||||
 |Total tid|---|12h 50min|
+
+---  
+
+###Tidslogg iteration 7, vecka 20.  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|||||  
+|||||
+|||||
+|||||
+|Total tid|---||
+
+---  
+
+###Tidslogg iteration 8, vecka 21.  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|||||  
+|||||
+|||||
+|||||
+|Total tid|---||
+
+---  
+
+###Tidslogg iteration 9, vecka 22.  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|||||  
+|||||
+|||||
+|||||
+|Total tid|---||
+
+---  
 
 ###Total tid från alla iterationer
 
