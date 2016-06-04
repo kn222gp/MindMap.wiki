@@ -32,8 +32,8 @@ Eftersom jag ska kunna dela varje mindmap med fler personer så kan google vara 
 * Man ska kunna spara sin mind map lokalt på telefonen.
 
 ####Extra krav
-Man ska kunna dela sin mindmap så att flera personer kan vara inne på samma mindmap och ändra i den tillsammans, tänk google docs.
-Synkning mot google för att kunna fortsätta där man slutade fast på en annan enhet.
+* Man ska kunna dela sin mindmap så att flera personer kan vara inne på samma mindmap och ändra i den tillsammans, tänk google docs.  
+* Synkning mot google för att kunna fortsätta där man slutade fast på en annan enhet.
 
 ####Teknik
 Miljö: Android Studio/NetBeans eller IntelliJ IDEA  
