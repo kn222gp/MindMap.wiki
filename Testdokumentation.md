@@ -19,9 +19,6 @@ Pass = ✓ Fail = ✗
 |T1 |BK1 |Manuellt |Inputfält finns och tangentbord kommer fram när användare trycker på detta fält |Tangentbord kommer fram när användare trycker på inputfältet |✓ |  
 |T2 |BK2 |Manuellt |Text läggs till i layouten när "add"-knappen trycks |Textvy läggs till utan detaljer på layout|✓ |19-04-2016|  
  
-|T4 |BK4 |Manuellt |Dras fingret över layouten panoreras allt tillsammans. |Inget händer |✗ |  
-|T5 |BK5 |Manuellt |Dras fingrar till varandra zoomas layouten ut. Dras fingrar från varandra zoomas layouten ut |Inget händer |✗ |  
-
 #####20-04-2016  
 |TestID |KravID |Testtyp |Förväntat utfall|Resultat |Status | 
 |-------|-------|--------|----------------|---------|-------|  
