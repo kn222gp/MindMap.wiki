@@ -6,17 +6,35 @@
 * T3 - Hålls finger på en textvy och drar ska textvy flyttas med fingret position.
 * T4 - Hålls finger på layouten och drar ska alla textvyer flyttas tillsammans.
 * T5 - Hålls två fingrar på layout och drar dessa emot eller från varandra ska det zoomas in respektive ut.
+* T6 - Trycker användaren på diskett ikonen ska en ny sida visas.  
+* T7 - Trycker användaren på "save" ska filen sparas med det satta namnet.
+
 
 ###Testrapport 
 Pass = ✓ Fail = ✗  
 
-|TestID |KravID |Testtyp |Förväntat utfall|Resultat |Status |Datum |  
-|-------|-------|--------|----------------|---------|-------|------|  
-|T1 |BK1 |Manuellt |Inputfält finns och tangentbord kommer fram när användare trycker på detta fält |Tangentbord kommer fram när användare trycker på inputfältet |✓ |19-04-2016|  
+####19-04-2016  
+|TestID |KravID |Testtyp |Förväntat utfall|Resultat |Status | 
+|-------|-------|--------|----------------|---------|-------|  
+|T1 |BK1 |Manuellt |Inputfält finns och tangentbord kommer fram när användare trycker på detta fält |Tangentbord kommer fram när användare trycker på inputfältet |✓ |  
 |T2 |BK2 |Manuellt |Text läggs till i layouten när "add"-knappen trycks |Textvy läggs till utan detaljer på layout|✓ |19-04-2016|  
-|T3 |BK3 |Manuellt |Hålls finger på en textvy och drar ska textvy flyttas med fingret position |Appen krashar när finger hålls nere på tillagd textvy |✗ |20-04-2016|  
-|T4 |BK4 |Manuellt |Dras fingret över layouten panoreras allt tillsammans. |Inget händer |✗ |29-04-2016 |  
-|T5 |BK5 |Manuellt |Dras fingrar till varandra zoomas layouten ut. Dras fingrar från varandra zoomas layouten ut |Inget händer |✗ |29-04-2016 |  
+ 
+|T4 |BK4 |Manuellt |Dras fingret över layouten panoreras allt tillsammans. |Inget händer |✗ |  
+|T5 |BK5 |Manuellt |Dras fingrar till varandra zoomas layouten ut. Dras fingrar från varandra zoomas layouten ut |Inget händer |✗ |  
+
+####20-04-2016  
+|TestID |KravID |Testtyp |Förväntat utfall|Resultat |Status | 
+|-------|-------|--------|----------------|---------|-------|  
+|T1 |BK1 |Manuellt |Inputfält finns och tangentbord kommer fram när användare trycker på detta fält |Tangentbord kommer fram när användare trycker på inputfältet |✓ |  
+|T2 |BK2 |Manuellt |Text läggs till i layouten när "add"-knappen trycks |Textvy läggs till utan detaljer på layout|✓ |19-04-2016|  
+|T3 |BK3 |Manuellt |Hålls finger på en textvy och drar ska textvy flyttas med fingret position |Appen krashar när finger hålls nere på tillagd textvy |✗ |
+
+####29-04-2016  
+|T1 |BK1 |Manuellt |Inputfält finns och tangentbord kommer fram när användare trycker på detta fält |Tangentbord kommer fram när användare trycker på inputfältet |✓ |  
+|T2 |BK2 |Manuellt |Text läggs till i layouten när "add"-knappen trycks |Textvy läggs till utan detaljer på layout|✓ |19-04-2016|  
+|T3 |BK3 |Manuellt |Hålls finger på en textvy och drar ska textvy flyttas med fingret position |Appen krashar när finger hålls nere på tillagd textvy |✗ |
+|T4 |BK4 |Manuellt |Dras fingret över layouten panoreras allt tillsammans. |Inget händer |✗ |  
+|T5 |BK5 |Manuellt |Dras fingrar till varandra zoomas layouten ut. Dras fingrar från varandra zoomas layouten ut |Inget händer |✗ |  
 ---  
 
 #Krav
