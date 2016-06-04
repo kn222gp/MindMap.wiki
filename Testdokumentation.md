@@ -27,6 +27,8 @@ Pass = ✓ Fail = ✗
 |T3 |BK3 |Manuellt |Hålls finger på en textvy och drar ska textvy flyttas med fingret position |Appen krashar när finger hålls nere på tillagd textvy |✗ |
 
 #####29-04-2016  
+|TestID |KravID |Testtyp |Förväntat utfall|Resultat |Status | 
+|-------|-------|--------|----------------|---------|-------|  
 |T1 |BK1 |Manuellt |Inputfält finns och tangentbord kommer fram när användare trycker på detta fält |Tangentbord kommer fram när användare trycker på inputfältet |✓ |  
 |T2 |BK2 |Manuellt |Text läggs till i layouten när "add"-knappen trycks |Textvy läggs till utan detaljer på layout|✓ |   
 |T3 |BK3 |Manuellt |Hålls finger på en textvy och drar ska textvy flyttas med fingret position |Appen krashar när finger hålls nere på tillagd textvy |✗ |
