@@ -2,4 +2,4 @@
 [Tidslogg](https://github.com/kn222gp/MindMap/wiki/Tidsloggar)  
 [Testdokumentation](https://github.com/kn222gp/MindMap/wiki/Testdokumentation)  
 [Krav](https://github.com/kn222gp/MindMap/wiki/Krav)  
-[Teknisk dokumentation]()
+[Teknisk dokumentation](https://github.com/kn222gp/MindMap/wiki/Teknisk-dokumentation)
