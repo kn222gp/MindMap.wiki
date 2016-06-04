@@ -72,11 +72,9 @@
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
-|||||  
-|||||
-|||||
-|||||
-|Total tid|---||
+|Måndag|2016-05-16|6h|Refaktorering av kod.|  
+|Onsdag|2016-05-18|5h|Googlat om sparning på lokal enhet.|
+|Total tid|---|11h|
 
 ---  
 
@@ -84,11 +82,11 @@
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
-|||||  
+|Måndag|23-05-2016|3h|Save ikon för sparning.|  
+|Onsdag|25-05-2016|6h|Jobbat med save funktionen.|
+|Lördag|28-05-2016|2h|Pushat gammal opushad kod till github, samt jobbat vidare på sparfunktionen.|
 |||||
-|||||
-|||||
-|Total tid|---||
+|Total tid|---|11h|
 
 ---  
 
@@ -96,14 +94,14 @@
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
-|||||  
+|Måndag|30-05-2016|4h|Skapat activity som hämtar sparade filer.|  
+|Tisdag|31-05-2016|2h|Börjat på öppna funktionen.|
+|Onsdag|01-06-2016|5h 30min|Jobbat vidare på öppna funktionen. Skapat en meny när man håller inne länge på en fil.|
 |||||
-|||||
-|||||
-|Total tid|---||
+|Total tid|---|11h 30min|
 
 ---  
 
 ###Total tid från alla iterationer
 
-41h 15min
+74h 45min
