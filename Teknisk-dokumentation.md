@@ -3,7 +3,8 @@ Applikationen är under konstruktion
 Git och github har använts för att hantering av kod.  
 Testning har gjorts med hjälp av manuella tester medans appen byggts fram för att testa funktionalitet.  
   
-Appen är byggd i Android Studio och följer därmed Android Studios uppbyggnad av xml filer med samhörande java klasser.
+Appen är byggd i Android Studio och följer därmed Android Studios uppbyggnad av xml filer med samhörande java klasser.  
+Därmed ska inget annat än Android Studio behöva installeras för att fortsätta utveckla applikationen.  
 Appen har tre olika aktiviteter(sidor). En för att skapa sin mindmap, en för att spara sin mindmap och en för att öppna en sparad mindmap. I dagens skede fungerar inte öppnandet av sparade mindmaps och inte heller extra kraven är uppfyllda.  
     
 Klasserna som används är "MainActivity.java", "OpenMapActivity.java", "SaveMapActivity.java" och "ZoomableViewGroup.java"  
