@@ -3,3 +3,4 @@
 [Testdokumentation](https://github.com/kn222gp/MindMap/wiki/Testdokumentation)  
 [Krav](https://github.com/kn222gp/MindMap/wiki/Krav)  
 [Teknisk dokumentation](https://github.com/kn222gp/MindMap/wiki/Teknisk-dokumentation)
+[Installationsguide](https://github.com/kn222gp/MindMap/wiki/Installationsguide)
