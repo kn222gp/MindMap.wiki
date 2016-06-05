@@ -37,7 +37,7 @@
 ###Tidslogg iteration 4, vecka 17. 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
-|Har jobbat med teoretiska delen denna veckan.||||  
+||||Har jobbat med teoretiska delen denna veckan.|  
 |Total tid|---||
 
 ---  
@@ -45,7 +45,7 @@
 ###Tidslogg iteration 5, vecka 18. 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
-|Har jobbat med teoretiska delen denna veckan.||||  
+||||Har jobbat med teoretiska delen denna veckan.|  
 |Total tid|---||
 
 ---  
