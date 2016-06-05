@@ -16,4 +16,5 @@ Klasserna som används är "MainActivity.java", "OpenMapActivity.java", "SaveMap
 är den klass som används när användaren tryckt på diskett ikonen och då får sätta ett namn på sin mindmap och spara den.  
 ***ZoomableViewGroup.java***  
 är den klass som är störst och hanterar touch funktioner så som panorering, zoomning, flyttning och så vidare.  
+  
 Det finns en klass till som är tänkt att användas för att rita ut strecken mellan textvyerna och heter DrawView.java. Denna är under konstruktion och inte implementerad.  
