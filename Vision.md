@@ -35,4 +35,4 @@ Miljö: Android Studio/NetBeans eller IntelliJ IDEA
 Språk: Java
 
 ####Utvecklingsprocess och dokumentation
-För att utveckla min app kommer jag använda mig av den agila utvecklingsmetoden SCRUM för att bygga upp olika iterationer och använda dessa som min planering för projektet. Till detta kommer jag skriva kravspecifikation och risklista, iterationsplaner, samt en tidslogg. Utöver detta kommer jag ha regelbundna möten med andra studenter som också utvecklar mobila applikationer, för att diskutera eventuella problem jag stöter på och då hjälpa varandra i att komma vidare i utvecklingsprocessen.
+För att utveckla min app kommer jag använda mig av den agila utvecklingsmetoden SCRUM för att bygga upp olika iterationer och använda dessa som min planering för projektet. Till detta kommer jag skriva kravspecifikation, iterationsplaner, samt en tidslogg. Utöver detta kommer jag ha regelbundna möten med andra studenter som också utvecklar mobila applikationer, för att diskutera eventuella problem jag stöter på och då hjälpa varandra i att komma vidare i utvecklingsprocessen.
