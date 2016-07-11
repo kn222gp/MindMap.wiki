@@ -96,6 +96,21 @@
 
 ---  
 
+###Tidslogg iteration 10, vecka 26 (Kompletterande iteration).  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Torsdag|23-06-2016|4h|Googling om sparande xml filer, samt försök till detta.|  
+|Söndag|26-06-2016|6h|Jobbat med linje mellan bubblorna.|
+|Tisdag|28-06-2016|2h 30min|Fortsatt jobb med linjerna. Får bara en linje som försvinner när man försöker sätta en ny.|
+|Onsdag|29-05-2016|2h 30min|Kan dra flera linjer mellan flera views nu. Liten bugg som skapar streck direkt när man lägger till en ny view.|
+|Lördag|2-07-2016|3h|Ordnat buggen med sträcken. Lagt till ikoner för att aktivera/avaktivera funktionaliteten att dra sträck, samt ordnat upp lite i koden.|
+|||||
+|Total tid|---|18h|
+
+---  
+
+
 ###Total tid från alla iterationer
 
-74h 45min
+92h 45min
