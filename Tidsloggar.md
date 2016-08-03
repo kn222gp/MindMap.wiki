@@ -110,7 +110,19 @@
 
 ---  
 
+###Tidslogg iteration 11, vecka 29 (Kompletterande iteration).  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Måndag|18-07-2016|6h|Rekonstruerat kod för att lättare kunna spara och dra sträck.|  
+|Tisdag|19-07-2016|5h|Jobbat med linje mellan bubblorna, linjerna uppdateras nu när bubblor dras runt.|
+|Torsdag|21-07-2016|8h|Jobbat med sparfunktionen och det går nu att spara filer korrekt.|
+|Fredag|22-07-2016|1h|Finslipning av kod, fixat diverse småbuggar så som att sträcken hamnar över bubblorna med mera.|
+|||||
+|Total tid|---|20h|
+
+---  
 
 ###Total tid från alla iterationer
 
-92h 45min
+112h 45min
