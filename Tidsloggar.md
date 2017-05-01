@@ -159,6 +159,21 @@
 |||||
 |Total tid|---|11h 20min|
 
+---  
+
+### Tidslogg iteration 14, vecka 3 2017 (Kompletterande iteration).  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Lördag|14-01-2017|~1h|Fixat så filer öppnas med ett klick istället för meny.|  
+|Söndag|15-01-2017|2h 30 min|Gjort om menyn och fixat delete funktionen för vald fil istället för temporär fil.|
+|Måndag|16-01-2017|~1h 30 min|Jobbat vidare med linjebuggen utan lyckat resultat. Måste debugga ett steg längre bak nästa gång.|
+|||||
+|Total tid|---|~5h|
+
+---  
+
+
 ### Total tid från alla iterationer
 
-~144h
+~149h
