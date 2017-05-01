@@ -150,4 +150,4 @@
 
 ### Total tid från alla iterationer
 
-124h 45min
+132h 45min
