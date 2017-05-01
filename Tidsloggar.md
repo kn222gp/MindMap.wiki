@@ -123,6 +123,17 @@
 
 ---  
 
+
+###Tidslogg iteration 12, vecka 30 (Kompletterande iteration).  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Måndag|25-07-2016|6h|Jobbat med buggarna vid sparning.|  
+|Tisdag|26-07-2016|6h|Jobbat med buggarna kring linjerna.|
+|||||
+|Total tid|---|12h|
+
+---  
 ###Total tid från alla iterationer
 
-112h 45min
+124h 45min
