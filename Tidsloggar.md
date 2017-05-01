@@ -1,4 +1,4 @@
-###Tidslogg iteration 1, vecka 14.  
+### Tidslogg iteration 1, vecka 14.  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -10,7 +10,7 @@
 
 ---  
 
-###Tidslogg iteration 2, vecka 15.  
+### Tidslogg iteration 2, vecka 15.  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -22,7 +22,7 @@
 
 ---  
 
-###Tidslogg iteration 3, vecka 16.  
+### Tidslogg iteration 3, vecka 16.  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -34,7 +34,7 @@
 
 ---  
 
-###Tidslogg iteration 4, vecka 17. 
+### Tidslogg iteration 4, vecka 17. 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
 ||||Har jobbat med teoretiska delen denna veckan.|  
@@ -42,7 +42,7 @@
 
 ---  
 
-###Tidslogg iteration 5, vecka 18. 
+### Tidslogg iteration 5, vecka 18. 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
 ||||Har jobbat med teoretiska delen denna veckan.|  
@@ -50,7 +50,7 @@
 
 ---  
 
-###Tidslogg iteration 6, vecka 19.  
+### Tidslogg iteration 6, vecka 19.  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -62,7 +62,7 @@
 
 ---  
 
-###Tidslogg iteration 7, vecka 20.  
+### Tidslogg iteration 7, vecka 20.  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -72,7 +72,7 @@
 
 ---  
 
-###Tidslogg iteration 8, vecka 21.  
+### Tidslogg iteration 8, vecka 21.  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -84,7 +84,7 @@
 
 ---  
 
-###Tidslogg iteration 9, vecka 22.  
+### Tidslogg iteration 9, vecka 22.  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -96,7 +96,7 @@
 
 ---  
 
-###Tidslogg iteration 10, vecka 26 (Kompletterande iteration).  
+### Tidslogg iteration 10, vecka 26 (Kompletterande iteration).  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -110,7 +110,7 @@
 
 ---  
 
-###Tidslogg iteration 11, vecka 29 (Kompletterande iteration).  
+### Tidslogg iteration 11, vecka 29 (Kompletterande iteration).  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -124,7 +124,7 @@
 ---  
 
 
-###Tidslogg iteration 12, vecka 30 (Kompletterande iteration).  
+### Tidslogg iteration 12, vecka 30 (Kompletterande iteration).  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -134,6 +134,6 @@
 |Total tid|---|12h|
 
 ---  
-###Total tid från alla iterationer
+### Total tid från alla iterationer
 
 124h 45min
