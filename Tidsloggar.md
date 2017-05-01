@@ -199,6 +199,18 @@
 ---  
 
 
+### Tidslogg iteration 18, vecka 17 2017 (Kompletterande iteration).  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Lördag|22-04-2017|1h|Kollat så allt som ska kompletteras är klart.|  
+|Lördag|22-04-2017|~2h|Lagt till "Settings" sida.|  
+|Söndag|23-04-2017|4h|Ändrat "Settings" sidan så att man kan ändra färger.|  
+|||||
+|Total tid|---|~7h|
+
+---  
+
 ### Total tid från alla iterationer
 
-~165.5 h
+~172.5 h
