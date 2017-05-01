@@ -148,6 +148,17 @@
 
 ---  
 
+
+### Tidslogg iteration 14, vecka 3 2017 (Kompletterande iteration).  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Tisdag|10-01-2017|4h 20 min|Fixat så det går att ladda in en temporär fil. Märkt att linjerna blir förskjutna när filen laddas in|  
+|Torsdag|12-01-2017|3h|Undersökt varför linjerna blir förskjutna vid inladdning.|
+|Fredag|13-01-2017|4h|Fortsatt undersökt varför linjerna blir förskjutna vid inladdning. Kan ha hittat anledning.|
+|||||
+|Total tid|---|11h 20min|
+
 ### Total tid från alla iterationer
 
-132h 45min
+~144h
