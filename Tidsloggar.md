@@ -186,6 +186,19 @@
 ---  
 
 
+### Tidslogg iteration 17, vecka 14 2017 (Kompletterande iteration).  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Tisdag|28-03-2017|~2h|Fixa till kod i MainActivity utifrån den nya load funktionen.|  
+|Onsdag|29-03-2017|3h|Undersökt varför "Clear board" inte funkar som tänkt.|
+|Lördag|01-04-2017|4h|JObbat med funktionaliteten att rensa bubblorna. Funkar nu som planerat.|
+|||||
+|Total tid|---|~9h|
+
+---  
+
+
 ### Total tid från alla iterationer
 
-~156.5 h
+~165.5 h
