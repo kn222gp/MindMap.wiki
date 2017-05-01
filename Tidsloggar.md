@@ -161,7 +161,7 @@
 
 ---  
 
-### Tidslogg iteration 14, vecka 3 2017 (Kompletterande iteration).  
+### Tidslogg iteration 15, (Helg v3 & Måndag v4) 2017 (Kompletterande iteration).  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
@@ -173,7 +173,7 @@
 
 ---  
 
-### Tidslogg iteration 14, vecka 3 2017 (Kompletterande iteration).  
+### Tidslogg iteration 16, vecka 11 2017 (Kompletterande iteration).  
 
 |Dag|Datum|Tid|Jobbat med...|  
 |---|---|---|---|
