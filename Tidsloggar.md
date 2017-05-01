@@ -134,6 +134,20 @@
 |Total tid|---|12h|
 
 ---  
+
+
+### Tidslogg iteration 13, vecka 39 & 40 (Kompletterande iteration).  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Måndag|26-09-2016|2h|Kollat upp kod i MainActivity som behövs fixas.|  
+|Tisdag|27-09-2016|3h|Börjat jobba med koden i MainActivity.|  
+|Måndag|03-10-2016|3h|Lagt till kod för att hantera borttagning av sparade filer i OpenMapActivity.|
+|||||
+|Total tid|---|8h|
+
+---  
+
 ### Total tid från alla iterationer
 
 124h 45min
