@@ -173,7 +173,19 @@
 
 ---  
 
+### Tidslogg iteration 14, vecka 3 2017 (Kompletterande iteration).  
+
+|Dag|Datum|Tid|Jobbat med...|  
+|---|---|---|---|
+|Måndag|06-03-2017|2h|Debuggat inladdningen av sparade filer.|  
+|Onsdag|08-03-2017|~4h|Jobbat med linjebuggen, visade sig att textvyerna inte har någon satt bredd eller höjd vid inladdning och därför måste jag använda measuredWidth & measuredHeight istället för vanligt getWidth och getHeight.|
+|Torsdag|09-03-2017|~1h 30 min|Gjort nödvändiga ändringar för att linjerna ska funka som planerat och bör nu göra det.|
+|||||
+|Total tid|---|~7h 30 min|
+
+---  
+
 
 ### Total tid från alla iterationer
 
-~149h
+~156.5 h
